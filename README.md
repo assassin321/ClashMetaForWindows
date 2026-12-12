@@ -1,3 +1,7 @@
+<h1 align="center">
+  <img src="./resources/icon.png" alt="Clash" width="128" />
+</h1>
+
 <h1 align="center">Clash Meta For Windows</h1>
 
 <h3 align="center">Another <a href="https://github.com/MetaCubeX/mihomo">Mihomo</a> GUI</h3>
@@ -5,7 +9,6 @@
 <p align="center">
   <a href="https://github.com/assassin321/ClashMetaForWindows/releases/latest"><img src="https://img.shields.io/github/v/release/assassin321/ClashMetaForWindows?label=latest"></a>
   <a href="https://github.com/assassin321/ClashMetaForWindows/releases/tag/rolling"><img src="https://img.shields.io/badge/-rolling-orange"></a>
-  <a href="https://t.me/+y7rcYjEKIiI1NzZl"><img src="https://img.shields.io/badge/Telegram-Group-blue?logo=telegram"></a>
 </p>
 
 ## 特性
