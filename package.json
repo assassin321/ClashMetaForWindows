@@ -1,6 +1,6 @@
 {
   "name": "clashmetafw",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "description": "Clash Meta For Windows",
   "type": "module",
   "main": "./out/main/index.js",
